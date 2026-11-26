@@ -41,14 +41,14 @@ function initMobileNav() {
 const projectData = [
   {
     id: 'ai-chatbot',
-    name: 'AI CHATBOT',
+    name: 'RAYMOND AI',
     image: 'images/project1.jpg',
     description: 'Raymond AI Chatbot is a web-based AI assistant designed to provide quick and interactive responses to users. It features a simple and clean chat interface where users can ask questions, get information, and interact with the AI in real time.',
     tags: ['Node.js', 'Express', 'JWT', 'JavaScript',
             'HTML', 'CSS'
     ],
     category: ['web'],
-    link: 'https://raymond-aichatbot.vercel.app/'
+    link: 'https://raymond-chatbot.vercel.app'
   },
   {
     id: 'count',
